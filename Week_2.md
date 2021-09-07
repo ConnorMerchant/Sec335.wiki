@@ -1,7 +1,7 @@
 ## This week we covered scanning and a more active method of recon. Mainly what we worked on was sweeping networks.
 
 * Host Discovery Assignment
-*
+* Lab 1 and 2 port scanning
 
 ## Notes
 
