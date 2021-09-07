@@ -10,4 +10,4 @@
 * [Passive Recon](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon)
 ## Tasks
 * [Chrome Remote Desktop](https://github.com/ConnorMerchant/Sec335/wiki/Chrome_Remote_Desktop)
-* [Passive Recon Class](https://github.com/ConnorMerchant/Sec335/wiki/Passive Recon Class)
+* [Passive Recon Class Activity](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon_Class)
