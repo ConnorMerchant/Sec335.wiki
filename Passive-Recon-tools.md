@@ -1,6 +1,6 @@
 # Overview
 
-This is a list of the tools that can be used for passive recon. A lot of these tools help you maximize your potential for finding what you need using search engines
+This is a list of the tools that can be used for passive recon. A lot of these tools help you maximize your potential for finding what you need using search engines.
 
 
 ### Shodan.io 
