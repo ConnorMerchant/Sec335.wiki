@@ -7,6 +7,7 @@
 
 ## Tools
 * [Passive Recon Tools](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon_tools)
+* [Active Recon Tools](https://github.com/ConnorMerchant/Sec335/wiki/Active_Recon_tools)
 ## Concepts
 * [Passive Recon](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon)
 ## Tasks
