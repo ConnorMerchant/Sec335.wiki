@@ -13,5 +13,6 @@
 ## Tasks
 * [Chrome Remote Desktop](https://github.com/ConnorMerchant/Sec335/wiki/Chrome_Remote_Desktop)
 * [Passive Recon Class Activity](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon_Class)
+*[Host Discovery](https://github.com/ConnorMerchant/Sec335/wiki/Host-Discovery)
 ## Terms 
 * [Attack Methods](https://github.com/ConnorMerchant/Sec335/wiki/Attack_Methods)
