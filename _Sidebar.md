@@ -6,7 +6,7 @@
 * [Week 2](https://github.com/ConnorMerchant/Sec335/wiki/Week_2)
 
 ## Tools
-* [Passive Recon Tools](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon_tools)
+* [Passive Recon Tools](https://github.com/ConnorMerchant/Sec335/wiki/Passive-Recon-tools)
 * [Active Recon Tools](https://github.com/ConnorMerchant/Sec335/wiki/Active_Recon_tools)
 ## Concepts
 * [Passive Recon](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon)
