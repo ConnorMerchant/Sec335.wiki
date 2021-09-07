@@ -3,8 +3,8 @@
 ### Ping sweep 
 Line to pull online up addresses on the range 10.0.5.2-50 and push them to a file
 
-'''for i in {2..50} ;do (ping -c 1 -W .5  10.0.5.$i> /dev/null && echo "10.0.5.$i" &) ;done > sweep.txt
-'''
+```for i in {2..50} ;do (ping -c 1 -W .5  10.0.5.$i> /dev/null && echo "10.0.5.$i" &) ;done > sweep.txt
+```
 
 ### NMAP ping sweep
 Line to pull online up addresses on the range 10.0.5.2-50 and push them to a file
