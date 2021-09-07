@@ -2,7 +2,7 @@
 * [Home](https://github.com/ConnorMerchant/Sec335/wiki)
 
 ## Weekly updates
-* [Week 1](https://github.com/ConnorMerchant/Sec335/wiki/Week 1)
+* [Week 1](https://github.com/ConnorMerchant/Sec335/wiki/Week_1)
 
 ## Tools
 * [Week 1](https://github.com/ConnorMerchant/Sec335/wiki/Week 1)
