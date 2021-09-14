@@ -16,5 +16,6 @@
 *[Host Discovery](https://github.com/ConnorMerchant/Sec335/wiki/Host-Discovery)
 * [Nmap Scan](https://github.com/ConnorMerchant/Sec335/wiki/Nmap-Scan)
 * [Hacking Laws](https://github.com/ConnorMerchant/Sec335/wiki/Hacking_Laws)
+* [DNS Enumeration](https://github.com/ConnorMerchant/Sec335/wiki/DNS-Enumeration)
 ## Terms 
 * [Attack Methods](https://github.com/ConnorMerchant/Sec335/wiki/Attack_Methods)
