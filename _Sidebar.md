@@ -15,5 +15,6 @@
 * [Passive Recon Class Activity](https://github.com/ConnorMerchant/Sec335/wiki/Passive_Recon_Class)
 *[Host Discovery](https://github.com/ConnorMerchant/Sec335/wiki/Host-Discovery)
 * [Nmap Scan](https://github.com/ConnorMerchant/Sec335/wiki/Nmap-Scan)
+* [Hacking Laws](https://github.com/ConnorMerchant/Sec335/wiki/Hacking_Laws)
 ## Terms 
 * [Attack Methods](https://github.com/ConnorMerchant/Sec335/wiki/Attack_Methods)
