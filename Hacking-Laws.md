@@ -14,14 +14,14 @@ Visit the FBI Cyber Most Wanted Page: https://www.fbi.gov/wanted/cyber (Links to
 and select one individual/group to research and answer the following:
 ### Kim Il
 
-< Brief Description of Crimes 
+- Brief Description of Crimes 
 
  The warrant that they put out for him is for conspiracy to commit one count of wire and bank fraud, and one count of conspiracy to commit computer fraud. However he is also believed to be tied to a number of malicious cryptocurrency applications and is allegedly tied to a number of criminal organizations and conspiracy's. 
 
-< What was there motive why do you think that carried out their activity?
+- What was there motive why do you think that carried out their activity?
 
  He is a North Korean state sponsored hacker. His motivation could be a number of things but most likely it stems from a desire to survive in North Korea. He now could possibly be doing it for money or power or honor. However he could just as likely be doing it in order to keep himself and his family alive.
 
-< What was their intent, what did the hope the intended outcome was?
+- What was their intent, what did the hope the intended outcome was?
 
 From what the report states there is not really a clear intended outcome for his crime. If I had to give an intended outcome it would be bringing more power to North Korea. This could be gaining Intel or funding for the government, terrorizing there enemies by destruction and disruption of infrastructure and technology. 
