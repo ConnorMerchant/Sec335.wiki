@@ -4,7 +4,7 @@
 ## Weekly updates
 * [Week 1](https://github.com/ConnorMerchant/Sec335/wiki/Week_1)
 * [Week 2](https://github.com/ConnorMerchant/Sec335/wiki/Week_2)
-
+* [Week 4](https://github.com/ConnorMerchant/Sec335/wiki/Week_4)
 ## Tools
 * [Passive Recon Tools](https://github.com/ConnorMerchant/Sec335/wiki/Passive-Recon-tools)
 * [Active Recon Tools](https://github.com/ConnorMerchant/Sec335/wiki/Active-Recon-tools)
