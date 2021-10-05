@@ -35,5 +35,7 @@ ncrack --user agoldstein -P adampass.txt http://10.0.5.20
 ```
 
 ![](https://github.com/ConnorMerchant/Sec335/blob/main/ncrack.PNG)
+
 ## Issues
 
+Rsmangler was really finicky with the choices you could make and have it successfully run.
