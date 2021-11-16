@@ -14,3 +14,5 @@ find / -perm -o+w -type f 2>/dev/null
 
 find / -perm -o+w -type f -not -path "/sys/*" -not -path "/proc/*" 2>/dev/null
 ```
+
+You can filter paths for both versions and more documentation can be found [here](https://www.hackingarticles.in/linux-privilege-escalation-using-suid-binaries/)
