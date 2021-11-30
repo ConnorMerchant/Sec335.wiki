@@ -110,3 +110,7 @@ exit
 exit
 show interfaces wireguard wg0 public-key
 ```
+
+#Timeline/Reflection 
+
+This whole lab took me approximately 3 hours including downloading the ISO files. This lab was all things I had done before and the biggest thing holding me back was waiting on the machines to download things and install things. The only issue I ran into was VMware trying to auto install the CentOS operating system and that was a bit of a pain but all I needed to do was set it to not run any operating system at first.
